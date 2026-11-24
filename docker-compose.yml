@@ -1,0 +1,6 @@
+services:
+  mirotalk-c2c:
+    image: elestio/mirotalk:latest
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
