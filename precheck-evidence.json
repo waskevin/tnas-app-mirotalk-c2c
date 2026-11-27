@@ -1,0 +1,14 @@
+{
+  "number": 47,
+  "name": "MiroTalk C2C",
+  "dual_arch": true,
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "evidence": "http_screenshot",
+  "screenshot_path": "precheck-screenshots/mirotalk-c2c/x86_64/run.png",
+  "precheck_status": "http_ok",
+  "runtime_note": "x86_64 runtime probe used temporary MongoDB; container connected to MongoDB and returned HTTP 200 on port 40620; admin login page screenshot captured",
+  "submission_status": "not_submitted"
+}
