@@ -1,6 +1,11 @@
 services:
-  mirotalk-c2c:
-    image: elestio/mirotalk:latest
+  mirotalkc2c:
+    image: mirotalk/c2c@sha256:c51088018a186555debe34b00f64e14afdffa850993402380d25bd6461f699fd
+    user: "1000:1000"
     restart: unless-stopped
-    environment:
-      TZ: Asia/Shanghai
+    ports:
+      - "14566:8080"
+    env_file:
+      - ./config/mirotalk.env
+    volumes:
+      - ./config/mirotalk.env:/src/.env:ro

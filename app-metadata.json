@@ -1,12 +1,13 @@
 {
   "name": "MiroTalk C2C",
   "source": "https://c2c.mirotalk.com",
-  "docker_image": "elestio/mirotalk:latest",
-  "version": "latest",
+  "docker_image": "mirotalk/c2c@sha256:c51088018a186555debe34b00f64e14afdffa850993402380d25bd6461f699fd",
+  "version": "digest-c5108801",
   "repository": "https://github.com/waskevin/tnas-app-mirotalk-c2c",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
+  "description": "MiroTalk C2C is a self-hosted peer-to-peer WebRTC cam-to-cam video calling service with screen sharing and end-to-end encryption.",
   "submission_status": "not_submitted"
 }
