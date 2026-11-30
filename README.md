@@ -1,6 +1,5 @@
 # MiroTalk C2C for TerraMaster TOS
 
-
 ## 应用信息
 
 - 上游项目：https://c2c.mirotalk.com
@@ -14,8 +13,6 @@ docker compose up -d
 ```
 
 本 Compose 按官方 `docker-compose.template.yml` 使用非 root 用户、8080 端口和只读环境配置；TOS 宿主端口 14566 映射到容器 8080。部署前必须替换 `API_KEY_SECRET`，并按需配置 TURN。该应用为无数据库的实时 WebRTC 服务，不需要持久化业务卷。
-
-## 状态
 
 ## 应用简介
 
