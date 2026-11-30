@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "MiroTalk C2C is a self-hosted peer-to-peer WebRTC cam-to-cam video calling service with screen sharing and end-to-end encryption.",
-  "submission_status": "submitted_pending_review"
+  "description": "MiroTalk C2C is a self-hosted peer-to-peer WebRTC cam-to-cam video calling service with screen sharing and end-to-end encryption."
 }
